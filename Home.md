@@ -20,4 +20,4 @@ Edition	Windows 10 Pro <br>
 Version	20H2 <br>
 Installed on	‎4/‎12/‎2021 <br>
 OS build	19042.1415 <br>
-Experience	Windows Feature Experience Pack 120.2212.3920.0 <br>
+Experience	Windows Feature Experience Pack 120.2212.3920.0 

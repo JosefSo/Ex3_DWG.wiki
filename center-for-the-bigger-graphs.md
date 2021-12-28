@@ -1,2 +1,2 @@
-center for smaller graphs:<br>
-<a href="https://imgur.com/SRCqVRr"><img src="https://i.imgur.com/SRCqVRr.png" title="source: imgur.com" /></a>
+center for the bigger graphs, the thrid row reffers to a graph with 1,000,000 vertices:<br>
+<a href="https://imgur.com/KqJe5lm"><img src="https://i.imgur.com/KqJe5lm.png" title="source: imgur.com" /></a>

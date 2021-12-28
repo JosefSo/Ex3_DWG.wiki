@@ -15,7 +15,6 @@ System type	64-bit operating system, x64-based processor <br>
 Pen and touch	Pen support <br>
 
 <b> Opertaing system: </b> <br>
-
 Edition	Windows 10 Pro <br>
 Version	20H2 <br>
 Installed on	‎4/‎12/‎2021 <br>

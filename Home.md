@@ -5,6 +5,7 @@ The implementation in java is in the next repository <br>
 https://github.com/SaliSharfman/Ex2_DirectedWeightedGraph.git 
 
 All the algorithms we runned them on the same computer, java in intellij and python in pycharm.<br>
+
 <b> The computer specifications: </b> <br>
 Device name	DESKTOP-QBTQG4D <br>
 Processor	Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz   2.50 GHz <br>
